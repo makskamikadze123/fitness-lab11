@@ -1,0 +1,24 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: "Segoe UI", Arial, sans-serif; background: #f2f7f5; color: #1a202c; }
+header { background: #0f766e; color: #fff; padding: 20px 32px; }
+header h1 { margin: 0; font-size: 28px; }
+header p { margin: 4px 0 0; opacity: .85; }
+main { max-width: 1100px; margin: 0 auto; padding: 24px; }
+h2 { font-size: 20px; }
+.gallery { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 18px; }
+.card { background: #fff; border-radius: 10px; box-shadow: 0 1px 4px rgba(0,0,0,.15); overflow: hidden; display: flex; flex-direction: column; }
+.card img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; background: #e2e8f0; }
+.card .info { padding: 10px 12px 14px; }
+.card .title { font-weight: 600; margin: 0 0 4px; }
+.card .trainer, .card .meta { margin: 0; font-size: 14px; color: #4a5568; }
+.badge { display: inline-block; margin-top: 8px; padding: 2px 8px; border-radius: 10px; font-size: 12px; background: #c6f6d5; color: #22543d; }
+.badge.none { background: #fed7d7; color: #742a2a; }
+.form-box { margin-top: 32px; background: #fff; padding: 20px; border-radius: 10px; box-shadow: 0 1px 4px rgba(0,0,0,.15); }
+form { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px; }
+label { display: flex; flex-direction: column; font-size: 14px; gap: 4px; }
+input { padding: 8px; border: 1px solid #cbd5e0; border-radius: 6px; font-size: 15px; }
+button { grid-column: 1 / -1; padding: 10px; background: #0f766e; color: #fff; border: 0; border-radius: 6px; font-size: 16px; cursor: pointer; }
+button:hover { background: #115e59; }
+#message { min-height: 22px; margin: 12px 0 0; font-weight: 600; }
+#message.ok { color: #2f855a; }
+#message.error { color: #c53030; }

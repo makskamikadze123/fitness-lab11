@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Фітнес-клуб – розклад занять</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header>
+    <h1>Фітнес-клуб</h1>
+    <p>Розклад групових занять</p>
+</header>
+<main>
+    <section>
+        <h2>Заняття в розкладі <span id="count"></span></h2>
+        <div id="gallery" class="gallery"></div>
+    </section>
+    <section class="form-box">
+        <h2>Додати нове заняття</h2>
+        <form id="workout-form">
+            <label>Назва <input name="title" required></label>
+            <label>Тренер <input name="trainer" required></label>
+            <label>Тривалість, хв <input name="duration" type="number" required></label>
+            <label>Кількість вільних місць <input name="seats" type="number" min="0" value="10" required></label>
+            <label>Посилання на обкладинку (необов’язково) <input name="cover"></label>
+            <button type="submit">Зберегти заняття</button>
+        </form>
+        <p id="message" role="status"></p>
+    </section>
+</main>
+<script src="app.js"></script>
+</body>
+</html>
